@@ -2,8 +2,8 @@
 name = "sigmaos_power_profiles_daemon"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
-description = "SigmaOS power-profiles-daemon component inspired by Linux Mint / Omarchy / Arch Linux."
+license = "GPL-3.0-or-later"
+description = "SigmaOS power-profiles-daemon component SigmaOS-native component"
 
 [dependencies]
 
