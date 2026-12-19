@@ -1,6 +1,6 @@
 ---
 name: sigmaos-power-profiles-daemon-maintenance
-description: Maintain SigmaOS-power-profiles-daemon (system): SigmaOS SigmaOS-power-profiles-daemon component
+description: "Maintain SigmaOS-power-profiles-daemon (system): SigmaOS SigmaOS-power-profiles-daemon component"
 ---
 
 # SigmaOS-power-profiles-daemon Maintenance & Parity Skill
