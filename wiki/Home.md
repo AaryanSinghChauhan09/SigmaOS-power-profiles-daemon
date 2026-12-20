@@ -1,6 +1,6 @@
 # SigmaOS-power-profiles-daemon
 
-SigmaOS SigmaOS-power-profiles-daemon component
+SigmaOS-power-profiles-daemon — power profile CLI.
 
 ## Overview
 
