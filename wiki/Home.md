@@ -4,7 +4,7 @@ SigmaOS-power-profiles-daemon — power profile CLI.
 
 ## Overview
 
-`SigmaOS-power-profiles-daemon` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-power-profiles-daemon` — SigmaOS-power-profiles-daemon — power profile CLI. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
