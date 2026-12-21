@@ -7,7 +7,7 @@ description = "SigmaOS-power-profiles-daemon — power profile CLI"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-power-profiles-daemon"]
 depends_on = []
 
 [maturity]
