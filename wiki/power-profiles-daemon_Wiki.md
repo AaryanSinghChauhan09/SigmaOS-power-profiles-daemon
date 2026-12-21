@@ -1,6 +1,6 @@
 # SigmaOS-power-profiles-daemon Component Wiki
 
-SigmaOS SigmaOS-power-profiles-daemon component
+SigmaOS-power-profiles-daemon — power profile CLI
 
 ## Component contract
 
