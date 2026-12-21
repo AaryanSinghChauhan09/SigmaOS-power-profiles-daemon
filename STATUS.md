@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS SigmaOS-power-profiles-daemon component
+- **Description:** SigmaOS-power-profiles-daemon — power profile CLI
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-power-profiles-daemon` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
