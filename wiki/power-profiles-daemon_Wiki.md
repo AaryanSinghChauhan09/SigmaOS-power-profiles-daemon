@@ -4,7 +4,7 @@ SigmaOS-power-profiles-daemon — power profile CLI
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-power-profiles-daemon`
 - **Maturity:** Implemented
 - **Language:** rust
 
