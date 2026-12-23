@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-power-profiles-daemon` code, tests, m
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-power-profiles-daemon" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
