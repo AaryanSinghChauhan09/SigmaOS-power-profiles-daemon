@@ -1,6 +1,6 @@
 # SigmaOS-power-profiles-daemon
 
-- **Description:** SigmaOS-power-profiles-daemon — power profile CLI
+- **Description:** Power profile CLI
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~392 non-empty LOC
 - **Tests:** `tests/` present
