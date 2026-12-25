@@ -11,7 +11,7 @@ Apply this skill when aligning `SigmaOS-power-profiles-daemon` (`Init System & S
 
 - **Debian Benchmark:** Debian `systemd` / `sysvinit` / Devuan `openrc`/`runit` unit separation and `policy-rc.d` discipline
 - **Linux Mint Benchmark:** Linux Mint desktop session service readiness, non-blocking startup, and clear service diagnostics
-- **Contract:** `provides`: `sigmaos-power-profiles-daemon` · `depends_on`: none
+- **Contract:** `provides`: `power-profiles`, `power-profile-cli`, `cpu-boost-control`, `cpufreq-governors`, `power-triggers` · `depends_on`: none
 
 ## 2. Packaging, FHS & Identity Rules
 
