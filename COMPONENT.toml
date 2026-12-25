@@ -3,15 +3,15 @@ name = "SigmaOS-power-profiles-daemon"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Power profile CLI"
+description = "Power profile daemon: power-saver/balanced/performance profiles via platform_profile or cpufreq, turbo boost control, governor management, AC/battery/thermal triggers with dwell hysteresis"
 license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
-provides = ["sigmaos-power-profiles-daemon"]
+provides = ["power-profiles", "power-profile-cli", "cpu-boost-control", "cpufreq-governors", "power-triggers"]
 depends_on = []
 
 [maturity]
-status = "Implemented"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "19 tests green; e2e verified on live host (intel_pstate: boost status, governor list, profile detect, trigger mapping)"
+next_milestone = "D-Bus API surface, persistent profile state, battery/AC notifier integration"

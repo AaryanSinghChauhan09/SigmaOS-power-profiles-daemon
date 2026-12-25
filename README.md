@@ -1,24 +1,24 @@
 # SigmaOS-power-profiles-daemon
 
-- **Description:** Power profile CLI
-- **Language:** rust · **Maturity:** Implemented
-- **Implementation:** Rust crate — 2 source file(s), ~392 non-empty LOC
+- **Description:** Power profile daemon: power-saver/balanced/performance profiles via platform_profile or cpufreq, turbo boost control, governor management, AC/battery/thermal triggers with dwell hysteresis
+- **Language:** rust · **Maturity:** Beta
+- **Implementation:** Rust crate — 5 source file(s), ~985 non-empty LOC
 - **Tests:** `tests/` present
-- **Provides:** `sigmaos-power-profiles-daemon`
+- **Provides:** `power-profiles`, `power-profile-cli`, `cpu-boost-control`, `cpufreq-governors`, `power-triggers`
 
 ## CLI
 
 ```
-usage: sigmaos-power-profiles-daemon get | set <profile> | list | status
+usage: sigmaos-power-profiles-daemon get | set <profile> | list | status | boost [status|on|off] | governors | governor <name> | trigger <ac|battery|thermal>
 ```
 
 ## Next milestone
 
-Hardware and runtime integration
+D-Bus API surface, persistent profile state, battery/AC notifier integration
 
 ## Test evidence
 
-Compiles and passes AAA unit tests
+19 tests green; e2e verified on live host (intel_pstate: boost status, governor list, profile detect, trigger mapping)
 
 ## Quick start
 
@@ -30,7 +30,7 @@ cargo run --release -- --help
 
 ## What's next
 
-- Declared next milestone: Hardware and runtime integration
+- Declared next milestone: D-Bus API surface, persistent profile state, battery/AC notifier integration
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 

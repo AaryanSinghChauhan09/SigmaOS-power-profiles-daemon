@@ -7,6 +7,9 @@ description = "Power profile CLI"
 
 [dependencies]
 
+[dev-dependencies]
+tempfile = "3"
+
 [lib]
 name = "sigmaos_power_profiles_daemon"
 path = "src/lib.rs"

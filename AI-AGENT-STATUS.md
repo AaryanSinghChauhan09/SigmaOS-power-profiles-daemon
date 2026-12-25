@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-power-profiles-daemon
-- **Description:** Power profile CLI
-- **Implementation:** Rust — 3 source file(s), ~402 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** Implemented
+- **Description:** Power profile daemon: power-saver/balanced/performance profiles via platform_profile or cpufreq, turbo boost control, governor management, AC/battery/thermal triggers with dwell hysteresis
+- **Implementation:** Rust — 6 source file(s), ~995 LOC + 1 shell script(s), ~78 LOC
+- **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: strip name-prefix from component description (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Working tree:** 8 uncommitted change(s)
 
 ## Connection status
 
@@ -20,15 +20,15 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** sigmaos-power-profiles-daemon
+- **Provides:** power-profiles, power-profile-cli, cpu-boost-control, cpufreq-governors, power-triggers
 - **Depends on:** —
 
 ## What's next
 
-- **Declared maturity:** `Implemented`
-- **Next milestone:** Hardware and runtime integration
-- **Test evidence:** Compiles and passes AAA unit tests
-- Declared next milestone: Hardware and runtime integration
+- **Declared maturity:** `Beta`
+- **Next milestone:** D-Bus API surface, persistent profile state, battery/AC notifier integration
+- **Test evidence:** 19 tests green; e2e verified on live host (intel_pstate: boost status, governor list, profile detect, trigger mapping)
+- Declared next milestone: D-Bus API surface, persistent profile state, battery/AC notifier integration
 - Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 

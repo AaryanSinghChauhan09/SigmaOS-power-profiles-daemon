@@ -6,6 +6,10 @@
 //! component isolation, stable API, deterministic tests.
 #![forbid(unsafe_code)]
 
+pub mod boost;
+pub mod governor;
+pub mod triggers;
+
 use std::fmt;
 /// Errors for `ServiceError` operations. Fail-fast: invalid input is rejected.
 #[derive(Debug, Clone, PartialEq, Eq)]
