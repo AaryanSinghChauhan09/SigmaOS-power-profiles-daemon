@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! SigmaOS-power-profiles-daemon — power profile CLI.
 //!
 //! Commands: get | set <power-saver|balanced|performance> | list | status
