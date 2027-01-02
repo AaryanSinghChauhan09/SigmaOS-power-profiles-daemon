@@ -1,0 +1,1 @@
+**SigmaOS-power-profiles-daemon** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-power-profiles-daemon) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-power-profiles-daemon/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
