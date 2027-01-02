@@ -1,6 +1,7 @@
 ## SigmaOS-power-profiles-daemon
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-power-profiles-daemon — Development Plan
 - [power-profiles-daemon_Wiki](power-profiles-daemon_Wiki.md) — SigmaOS-power-profiles-daemon Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-power-profiles-daemon — Regression Matrix
 - [SIGMAOS-POWER-PROFILES-DAEMON_Wiki](SIGMAOS-POWER-PROFILES-DAEMON_Wiki.md) — SigmaOS-SigmaOS-power-profiles-daemon Component Wiki
